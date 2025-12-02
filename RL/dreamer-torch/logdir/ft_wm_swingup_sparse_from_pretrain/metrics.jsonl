@@ -1,0 +1,471 @@
+{"step": 0, "dataset_size": 2000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 4.0}
+{"step": 0, "dataset_size": 2000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 4.0}
+{"step": 0, "dataset_size": 2000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 4.0}
+{"step": 0, "dataset_size": 2000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 4.0}
+{"step": 5000, "eval_return": 159.02877807617188, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 5000, "source_eval_return": 154.73388671875, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 7.3406500816345215}
+{"step": 5000}
+{"step": 5000, "eval_return": 0.0, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 5000, "model_loss": 2.6298446655273438, "model_grad_norm": 22.114002227783203, "image_loss": 0.7310671210289001, "reward_loss": 0.26117783784866333, "cont_loss": 1.202086347129594e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999998, "dyn_loss": 2.729332208633423, "rep_loss": 2.729332208633423, "kl": 2.571199655532837, "prior_ent": 37.17051696777344, "post_ent": 34.52449417114258, "normed_target_mean": 0.1157999113202095, "normed_target_std": 0.29921451210975647, "normed_target_min": 0.0047349510714411736, "normed_target_max": 3.943894624710083, "EMA_005": 0.0029207353945821524, "EMA_095": 0.2819421887397766, "value_mean": 0.008827799931168556, "value_std": 0.0005333800218068063, "value_min": 0.0070481933653354645, "value_max": 0.01031862385571003, "target_mean": 0.1187206357717514, "target_std": 0.29921451210975647, "target_min": 0.00765568669885397, "target_max": 3.946815252304077, "imag_reward_mean": 0.017614902928471565, "imag_reward_std": 0.050745345652103424, "imag_reward_min": 5.221367018748424e-07, "imag_reward_max": 0.806378185749054, "imag_action_mean": -0.29052630066871643, "imag_action_std": 0.630850613117218, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": 0.8209224939346313, "actor_loss": -0.10856866091489792, "actor_grad_norm": 0.3145545721054077, "value_loss": 9.867173194885254, "value_grad_norm": 15.188405990600586, "update_count": 100.0, "fps": 0}
+{"step": 8000, "dataset_size": 4000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 8.0}
+{"step": 8000, "dataset_size": 4000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 8.0}
+{"step": 8000, "dataset_size": 4000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 8.0}
+{"step": 8000, "dataset_size": 4000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 8.0}
+{"step": 12000, "dataset_size": 6000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 12.0}
+{"step": 12000, "dataset_size": 6000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 12.0}
+{"step": 12000, "dataset_size": 6000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 12.0}
+{"step": 12000, "dataset_size": 6000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 12.0}
+{"step": 15000, "eval_return": 213.16167602539062, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 15000, "source_eval_return": 242.95436096191406, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 9.563962936401367}
+{"step": 15000}
+{"step": 15000, "eval_return": 0.0, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 15000, "model_loss": 1.9191681146621704, "model_grad_norm": 6.002783298492432, "image_loss": 0.5292692184448242, "reward_loss": 0.0009323203703388572, "cont_loss": 7.0493550233252655e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.3149430751800537, "rep_loss": 2.3149430751800537, "kl": 2.0420496463775635, "prior_ent": 40.26803207397461, "post_ent": 38.0501594543457, "normed_target_mean": 0.010432549752295017, "normed_target_std": 0.05276596546173096, "normed_target_min": 0.0012259080540388823, "normed_target_max": 1.0319126844406128, "EMA_005": 0.06906981766223907, "EMA_095": 0.08964228630065918, "value_mean": 0.0735926479101181, "value_std": 0.0002822600363288075, "value_min": 0.06874475628137589, "value_max": 0.07391703128814697, "target_mean": 0.07950236648321152, "target_std": 0.05276596546173096, "target_min": 0.07029572874307632, "target_max": 1.1009825468063354, "imag_reward_mean": 0.000857262872159481, "imag_reward_std": 0.009983094409108162, "imag_reward_min": -7.167345188463514e-07, "imag_reward_max": 0.31653857231140137, "imag_action_mean": -0.1326000690460205, "imag_action_std": 0.615443229675293, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.21939252316951752, "actor_loss": -0.0057411110028624535, "actor_grad_norm": 0.0803951621055603, "value_loss": 1.760491132736206, "value_grad_norm": 2.68635630607605, "update_count": 2599.0, "fps": 6.93065795405783}
+{"step": 16000, "dataset_size": 8000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 16.0}
+{"step": 16000, "dataset_size": 8000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 16.0}
+{"step": 16000, "dataset_size": 8000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 16.0}
+{"step": 16000, "dataset_size": 8000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 16.0}
+{"step": 20000, "dataset_size": 10000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 20.0}
+{"step": 20000, "dataset_size": 10000.0, "train_return": 43.0, "train_length": 500.0, "train_episodes": 20.0}
+{"step": 20000, "dataset_size": 10000.0, "train_return": 6.0, "train_length": 500.0, "train_episodes": 20.0}
+{"step": 20000, "dataset_size": 10000.0, "train_return": 11.0, "train_length": 500.0, "train_episodes": 20.0}
+{"step": 24000, "dataset_size": 12000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 24.0}
+{"step": 24000, "dataset_size": 12000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 24.0}
+{"step": 24000, "dataset_size": 12000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 24.0}
+{"step": 24000, "dataset_size": 12000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 24.0}
+{"step": 25000, "eval_return": 209.84627532958984, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 25000, "source_eval_return": 149.205810546875, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 10.74232292175293}
+{"step": 25000}
+{"step": 25000, "eval_return": 4.8, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 25000, "model_loss": 2.1432759761810303, "model_grad_norm": 7.771148204803467, "image_loss": 0.6083189249038696, "reward_loss": 0.0015048893401399255, "cont_loss": 1.5026086278013828e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.5557525157928467, "rep_loss": 2.5557525157928467, "kl": 2.325330972671509, "prior_ent": 42.433006286621094, "post_ent": 39.964874267578125, "normed_target_mean": 0.1359691321849823, "normed_target_std": 0.29375043511390686, "normed_target_min": -0.0006775745423510671, "normed_target_max": 4.3210649490356445, "EMA_005": 0.08289913833141327, "EMA_095": 0.396054744720459, "value_mean": 0.18976843357086182, "value_std": 0.11804115027189255, "value_min": 0.08184438198804855, "value_max": 0.6047576069831848, "target_mean": 0.2253812998533249, "target_std": 0.3026207387447357, "target_min": 0.08207380771636963, "target_max": 4.499223232269287, "imag_reward_mean": 0.0038962620310485363, "imag_reward_std": 0.04600124433636665, "imag_reward_min": -1.9669532491661812e-07, "imag_reward_max": 1.0083975791931152, "imag_action_mean": 0.30242735147476196, "imag_action_std": 0.6949926614761353, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": 0.3622991740703583, "actor_loss": -0.03428686410188675, "actor_grad_norm": 0.08457410335540771, "value_loss": 1.3137093782424927, "value_grad_norm": 0.3060844838619232, "update_count": 5099.0, "fps": 6.956261309907259}
+{"step": 28000, "dataset_size": 14000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 28.0}
+{"step": 28000, "dataset_size": 14000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 28.0}
+{"step": 28000, "dataset_size": 14000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 28.0}
+{"step": 28000, "dataset_size": 14000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 28.0}
+{"step": 32000, "dataset_size": 16000.0, "train_return": 45.0, "train_length": 500.0, "train_episodes": 32.0}
+{"step": 32000, "dataset_size": 16000.0, "train_return": 18.0, "train_length": 500.0, "train_episodes": 32.0}
+{"step": 32000, "dataset_size": 16000.0, "train_return": 14.0, "train_length": 500.0, "train_episodes": 32.0}
+{"step": 32000, "dataset_size": 16000.0, "train_return": 0.0, "train_length": 500.0, "train_episodes": 32.0}
+{"step": 35000, "eval_return": 253.82979583740234, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 35000, "source_eval_return": 285.68096923828125, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 11.915196418762207}
+{"step": 35000}
+{"step": 35000, "eval_return": 28.8, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 35000, "model_loss": 2.230698823928833, "model_grad_norm": 7.802074432373047, "image_loss": 0.6309959292411804, "reward_loss": 0.0018106737406924367, "cont_loss": 1.6453343895661554e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.663154125213623, "rep_loss": 2.663154125213623, "kl": 2.4483656883239746, "prior_ent": 41.486717224121094, "post_ent": 38.915061950683594, "normed_target_mean": 0.4951232373714447, "normed_target_std": 0.431934118270874, "normed_target_min": -0.010941746644675732, "normed_target_max": 3.7963688373565674, "EMA_005": 0.2471688985824585, "EMA_095": 3.2247722148895264, "value_mean": 1.6602661609649658, "value_std": 1.0089232921600342, "value_min": 0.19665272533893585, "value_max": 4.657363414764404, "target_mean": 1.7701818943023682, "target_std": 1.2525646686553955, "target_min": 0.21247631311416626, "target_max": 11.177240371704102, "imag_reward_mean": 0.008372009731829166, "imag_reward_std": 0.09109248965978622, "imag_reward_min": -1.0662078864243085e-07, "imag_reward_max": 1.6420490741729736, "imag_action_mean": 0.004654248245060444, "imag_action_std": 0.8489489555358887, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.25045672059059143, "actor_loss": -0.03780210018157959, "actor_grad_norm": 0.10207554697990417, "value_loss": 1.2680786848068237, "value_grad_norm": 0.5576797723770142, "update_count": 7599.0, "fps": 6.929355929799116}
+{"step": 36000, "dataset_size": 18000.0, "train_return": 25.0, "train_length": 500.0, "train_episodes": 36.0}
+{"step": 36000, "dataset_size": 18000.0, "train_return": 27.0, "train_length": 500.0, "train_episodes": 36.0}
+{"step": 36000, "dataset_size": 18000.0, "train_return": 39.0, "train_length": 500.0, "train_episodes": 36.0}
+{"step": 36000, "dataset_size": 18000.0, "train_return": 28.0, "train_length": 500.0, "train_episodes": 36.0}
+{"step": 40000, "dataset_size": 20000.0, "train_return": 25.0, "train_length": 500.0, "train_episodes": 40.0}
+{"step": 40000, "dataset_size": 20000.0, "train_return": 24.0, "train_length": 500.0, "train_episodes": 40.0}
+{"step": 40000, "dataset_size": 20000.0, "train_return": 28.0, "train_length": 500.0, "train_episodes": 40.0}
+{"step": 40000, "dataset_size": 20000.0, "train_return": 28.0, "train_length": 500.0, "train_episodes": 40.0}
+{"step": 44000, "dataset_size": 22000.0, "train_return": 41.0, "train_length": 500.0, "train_episodes": 44.0}
+{"step": 44000, "dataset_size": 22000.0, "train_return": 72.0, "train_length": 500.0, "train_episodes": 44.0}
+{"step": 44000, "dataset_size": 22000.0, "train_return": 43.0, "train_length": 500.0, "train_episodes": 44.0}
+{"step": 44000, "dataset_size": 22000.0, "train_return": 62.0, "train_length": 500.0, "train_episodes": 44.0}
+{"step": 45000, "eval_return": 326.7690460205078, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 45000, "source_eval_return": 269.0395202636719, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 12.845352172851562}
+{"step": 45000}
+{"step": 45000, "eval_return": 88.1, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 45000, "model_loss": 2.2864315509796143, "model_grad_norm": 7.702945232391357, "image_loss": 0.659417450428009, "reward_loss": 0.00648645032197237, "cont_loss": 2.0547672938131534e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.7008795738220215, "rep_loss": 2.7008795738220215, "kl": 2.501702070236206, "prior_ent": 41.621036529541016, "post_ent": 38.994720458984375, "normed_target_mean": 0.5892319083213806, "normed_target_std": 0.34108710289001465, "normed_target_min": -0.03193621337413788, "normed_target_max": 2.442309856414795, "EMA_005": 0.9696632623672485, "EMA_095": 9.627633094787598, "value_mean": 5.90432596206665, "value_std": 2.6126022338867188, "value_min": 0.6387114524841309, "value_max": 11.968245506286621, "target_mean": 6.133254528045654, "target_std": 2.913055658340454, "target_min": 0.6780033111572266, "target_max": 21.363250732421875, "imag_reward_mean": 0.021920815110206604, "imag_reward_std": 0.1793549507856369, "imag_reward_min": -1.2826919260078284e-07, "imag_reward_max": 1.9913164377212524, "imag_action_mean": -0.029205048456788063, "imag_action_std": 0.8784661293029785, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.3793574273586273, "actor_loss": -0.026899652555584908, "actor_grad_norm": 0.06851902604103088, "value_loss": 1.3310507535934448, "value_grad_norm": 0.6810898184776306, "update_count": 10099.0, "fps": 6.917829347787369}
+{"step": 48000, "dataset_size": 24000.0, "train_return": 64.0, "train_length": 500.0, "train_episodes": 48.0}
+{"step": 48000, "dataset_size": 24000.0, "train_return": 166.0, "train_length": 500.0, "train_episodes": 48.0}
+{"step": 48000, "dataset_size": 24000.0, "train_return": 61.0, "train_length": 500.0, "train_episodes": 48.0}
+{"step": 48000, "dataset_size": 24000.0, "train_return": 69.0, "train_length": 500.0, "train_episodes": 48.0}
+{"step": 52000, "dataset_size": 26000.0, "train_return": 65.0, "train_length": 500.0, "train_episodes": 52.0}
+{"step": 52000, "dataset_size": 26000.0, "train_return": 46.0, "train_length": 500.0, "train_episodes": 52.0}
+{"step": 52000, "dataset_size": 26000.0, "train_return": 42.0, "train_length": 500.0, "train_episodes": 52.0}
+{"step": 52000, "dataset_size": 26000.0, "train_return": 42.0, "train_length": 500.0, "train_episodes": 52.0}
+{"step": 55000, "eval_return": 312.48939819335936, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 55000, "source_eval_return": 309.5186767578125, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 12.814314842224121}
+{"step": 55000}
+{"step": 55000, "eval_return": 79.8, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 55000, "model_loss": 2.2482051849365234, "model_grad_norm": 7.739792346954346, "image_loss": 0.6408417820930481, "reward_loss": 0.011363226920366287, "cont_loss": 2.2162180077223148e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.6600000858306885, "rep_loss": 2.6600000858306885, "kl": 2.4591445922851562, "prior_ent": 42.28791427612305, "post_ent": 39.705848693847656, "normed_target_mean": 0.6517030000686646, "normed_target_std": 0.3169267177581787, "normed_target_min": -0.07448653131723404, "normed_target_max": 1.9461476802825928, "EMA_005": 3.417754650115967, "EMA_095": 19.331356048583984, "value_mean": 13.469456672668457, "value_std": 4.701484203338623, "value_min": 1.9359714984893799, "value_max": 23.122554779052734, "target_mean": 13.807331085205078, "target_std": 5.0335259437561035, "target_min": 2.211137056350708, "target_max": 34.174827575683594, "imag_reward_mean": 0.04237613454461098, "imag_reward_std": 0.2588719427585602, "imag_reward_min": -1.3852118740942387e-07, "imag_reward_max": 2.004272937774658, "imag_action_mean": -0.001692847814410925, "imag_action_std": 0.8779314160346985, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.4602799713611603, "actor_loss": -0.020964257419109344, "actor_grad_norm": 0.0633893609046936, "value_loss": 1.2351229190826416, "value_grad_norm": 0.6666734218597412, "update_count": 12599.0, "fps": 6.893965045142069}
+{"step": 56000, "dataset_size": 28000.0, "train_return": 46.0, "train_length": 500.0, "train_episodes": 56.0}
+{"step": 56000, "dataset_size": 28000.0, "train_return": 65.0, "train_length": 500.0, "train_episodes": 56.0}
+{"step": 56000, "dataset_size": 28000.0, "train_return": 53.0, "train_length": 500.0, "train_episodes": 56.0}
+{"step": 56000, "dataset_size": 28000.0, "train_return": 57.0, "train_length": 500.0, "train_episodes": 56.0}
+{"step": 60000, "dataset_size": 30000.0, "train_return": 119.0, "train_length": 500.0, "train_episodes": 60.0}
+{"step": 60000, "dataset_size": 30000.0, "train_return": 86.0, "train_length": 500.0, "train_episodes": 60.0}
+{"step": 60000, "dataset_size": 30000.0, "train_return": 170.0, "train_length": 500.0, "train_episodes": 60.0}
+{"step": 60000, "dataset_size": 30000.0, "train_return": 88.0, "train_length": 500.0, "train_episodes": 60.0}
+{"step": 64000, "dataset_size": 32000.0, "train_return": 96.0, "train_length": 500.0, "train_episodes": 64.0}
+{"step": 64000, "dataset_size": 32000.0, "train_return": 180.0, "train_length": 500.0, "train_episodes": 64.0}
+{"step": 64000, "dataset_size": 32000.0, "train_return": 49.0, "train_length": 500.0, "train_episodes": 64.0}
+{"step": 64000, "dataset_size": 32000.0, "train_return": 178.0, "train_length": 500.0, "train_episodes": 64.0}
+{"step": 65000, "eval_return": 426.1590301513672, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 65000, "source_eval_return": 357.49737548828125, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 13.01145076751709}
+{"step": 65000}
+{"step": 65000, "eval_return": 187.3, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 65000, "model_loss": 2.205437421798706, "model_grad_norm": 7.659152984619141, "image_loss": 0.623862087726593, "reward_loss": 0.01519662607461214, "cont_loss": 2.2693041890065047e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.6106314659118652, "rep_loss": 2.6106314659118652, "kl": 2.400702476501465, "prior_ent": 42.85487365722656, "post_ent": 40.34132385253906, "normed_target_mean": 0.6593945026397705, "normed_target_std": 0.30444321036338806, "normed_target_min": -0.13347114622592926, "normed_target_max": 1.7861875295639038, "EMA_005": 9.645503044128418, "EMA_095": 31.04288673400879, "value_mean": 23.327585220336914, "value_std": 6.158111095428467, "value_min": 5.483458995819092, "value_max": 36.41862869262695, "target_mean": 23.73664093017578, "target_std": 6.512165069580078, "target_min": 6.774864196777344, "target_max": 47.898826599121094, "imag_reward_mean": 0.0623835027217865, "imag_reward_std": 0.3183133900165558, "imag_reward_min": -1.749515519122724e-07, "imag_reward_max": 2.0041022300720215, "imag_action_mean": 0.031780414283275604, "imag_action_std": 0.8695628046989441, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.4621250033378601, "actor_loss": -0.018648382276296616, "actor_grad_norm": 0.07927009463310242, "value_loss": 1.1552774906158447, "value_grad_norm": 0.6314561367034912, "update_count": 15099.0, "fps": 6.876839858584494}
+{"step": 68000, "dataset_size": 34000.0, "train_return": 151.0, "train_length": 500.0, "train_episodes": 68.0}
+{"step": 68000, "dataset_size": 34000.0, "train_return": 289.0, "train_length": 500.0, "train_episodes": 68.0}
+{"step": 68000, "dataset_size": 34000.0, "train_return": 161.0, "train_length": 500.0, "train_episodes": 68.0}
+{"step": 68000, "dataset_size": 34000.0, "train_return": 175.0, "train_length": 500.0, "train_episodes": 68.0}
+{"step": 72000, "dataset_size": 36000.0, "train_return": 202.0, "train_length": 500.0, "train_episodes": 72.0}
+{"step": 72000, "dataset_size": 36000.0, "train_return": 246.0, "train_length": 500.0, "train_episodes": 72.0}
+{"step": 72000, "dataset_size": 36000.0, "train_return": 220.0, "train_length": 500.0, "train_episodes": 72.0}
+{"step": 72000, "dataset_size": 36000.0, "train_return": 207.0, "train_length": 500.0, "train_episodes": 72.0}
+{"step": 75000, "eval_return": 393.3779571533203, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 75000, "source_eval_return": 383.2452697753906, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 13.543679237365723}
+{"step": 75000}
+{"step": 75000, "eval_return": 164.0, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 75000, "model_loss": 2.161626100540161, "model_grad_norm": 7.672848224639893, "image_loss": 0.6053566932678223, "reward_loss": 0.019114498049020767, "cont_loss": 2.6027506538905953e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.5619256496429443, "rep_loss": 2.5619256496429443, "kl": 2.3399922847747803, "prior_ent": 43.36026382446289, "post_ent": 40.92313003540039, "normed_target_mean": 0.574708104133606, "normed_target_std": 0.2965865135192871, "normed_target_min": -0.14426635205745697, "normed_target_max": 1.754290223121643, "EMA_005": 19.129941940307617, "EMA_095": 48.93421173095703, "value_mean": 35.51791763305664, "value_std": 8.105295181274414, "value_min": 11.898167610168457, "value_max": 58.67067337036133, "target_mean": 36.15473937988281, "target_std": 8.832326889038086, "target_min": 14.824734687805176, "target_max": 71.21723937988281, "imag_reward_mean": 0.10391707718372345, "imag_reward_std": 0.41264843940734863, "imag_reward_min": -1.8663406819996453e-07, "imag_reward_max": 2.003809690475464, "imag_action_mean": 0.024404659867286682, "imag_action_std": 0.857185959815979, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.5138586759567261, "actor_loss": -0.02080262266099453, "actor_grad_norm": 0.10880942642688751, "value_loss": 1.1263352632522583, "value_grad_norm": 0.6742249727249146, "update_count": 17599.0, "fps": 6.843582775809917}
+{"step": 76000, "dataset_size": 38000.0, "train_return": 284.0, "train_length": 500.0, "train_episodes": 76.0}
+{"step": 76000, "dataset_size": 38000.0, "train_return": 269.0, "train_length": 500.0, "train_episodes": 76.0}
+{"step": 76000, "dataset_size": 38000.0, "train_return": 278.0, "train_length": 500.0, "train_episodes": 76.0}
+{"step": 76000, "dataset_size": 38000.0, "train_return": 239.0, "train_length": 500.0, "train_episodes": 76.0}
+{"step": 80000, "dataset_size": 40000.0, "train_return": 279.0, "train_length": 500.0, "train_episodes": 80.0}
+{"step": 80000, "dataset_size": 40000.0, "train_return": 260.0, "train_length": 500.0, "train_episodes": 80.0}
+{"step": 80000, "dataset_size": 40000.0, "train_return": 297.0, "train_length": 500.0, "train_episodes": 80.0}
+{"step": 80000, "dataset_size": 40000.0, "train_return": 318.0, "train_length": 500.0, "train_episodes": 80.0}
+{"step": 84000, "dataset_size": 42000.0, "train_return": 269.0, "train_length": 500.0, "train_episodes": 84.0}
+{"step": 84000, "dataset_size": 42000.0, "train_return": 236.0, "train_length": 500.0, "train_episodes": 84.0}
+{"step": 84000, "dataset_size": 42000.0, "train_return": 232.0, "train_length": 500.0, "train_episodes": 84.0}
+{"step": 84000, "dataset_size": 42000.0, "train_return": 188.0, "train_length": 500.0, "train_episodes": 84.0}
+{"step": 85000, "eval_return": 464.235888671875, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 85000, "source_eval_return": 456.7017517089844, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 14.135306358337402}
+{"step": 85000}
+{"step": 85000, "eval_return": 273.9, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 85000, "model_loss": 2.114436388015747, "model_grad_norm": 7.569911003112793, "image_loss": 0.5863775014877319, "reward_loss": 0.022804303094744682, "cont_loss": 1.9541968737657456e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.508758544921875, "rep_loss": 2.508758544921875, "kl": 2.2728869915008545, "prior_ent": 43.76832962036133, "post_ent": 41.407325744628906, "normed_target_mean": 0.5314606428146362, "normed_target_std": 0.286068320274353, "normed_target_min": -0.12135863304138184, "normed_target_max": 1.4988218545913696, "EMA_005": 30.279794692993164, "EMA_095": 78.39971923828125, "value_mean": 54.876651763916016, "value_std": 12.836782455444336, "value_min": 20.596572875976562, "value_max": 89.54177856445312, "target_mean": 55.865230560302734, "target_std": 13.756043434143066, "target_min": 24.42862892150879, "target_max": 102.03105926513672, "imag_reward_mean": 0.1570916473865509, "imag_reward_std": 0.5089452862739563, "imag_reward_min": -1.69849400322164e-07, "imag_reward_max": 2.0035040378570557, "imag_action_mean": 0.007400562055408955, "imag_action_std": 0.8432647585868835, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.5600369572639465, "actor_loss": -0.020164113491773605, "actor_grad_norm": 0.12387610226869583, "value_loss": 1.1191439628601074, "value_grad_norm": 0.7040973901748657, "update_count": 20099.0, "fps": 6.843420802096599}
+{"step": 88000, "dataset_size": 44000.0, "train_return": 367.0, "train_length": 500.0, "train_episodes": 88.0}
+{"step": 88000, "dataset_size": 44000.0, "train_return": 254.0, "train_length": 500.0, "train_episodes": 88.0}
+{"step": 88000, "dataset_size": 44000.0, "train_return": 370.0, "train_length": 500.0, "train_episodes": 88.0}
+{"step": 88000, "dataset_size": 44000.0, "train_return": 262.0, "train_length": 500.0, "train_episodes": 88.0}
+{"step": 92000, "dataset_size": 46000.0, "train_return": 224.0, "train_length": 500.0, "train_episodes": 92.0}
+{"step": 92000, "dataset_size": 46000.0, "train_return": 244.0, "train_length": 500.0, "train_episodes": 92.0}
+{"step": 92000, "dataset_size": 46000.0, "train_return": 244.0, "train_length": 500.0, "train_episodes": 92.0}
+{"step": 92000, "dataset_size": 46000.0, "train_return": 258.0, "train_length": 500.0, "train_episodes": 92.0}
+{"step": 95000, "eval_return": 471.2767669677734, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 95000, "source_eval_return": 488.7095031738281, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 15.868335723876953}
+{"step": 95000}
+{"step": 95000, "eval_return": 276.3, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 95000, "model_loss": 2.0719289779663086, "model_grad_norm": 7.640631198883057, "image_loss": 0.5694983601570129, "reward_loss": 0.02573332190513611, "cont_loss": 1.922255236930237e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.461162805557251, "rep_loss": 2.461162805557251, "kl": 2.2136878967285156, "prior_ent": 43.99128341674805, "post_ent": 41.69780731201172, "normed_target_mean": 0.5440230369567871, "normed_target_std": 0.2835890054702759, "normed_target_min": -0.14213362336158752, "normed_target_max": 1.3548616170883179, "EMA_005": 45.861209869384766, "EMA_095": 111.6656723022461, "value_mean": 80.58527374267578, "value_std": 17.769927978515625, "value_min": 31.124692916870117, "value_max": 122.6793212890625, "target_mean": 81.71895599365234, "target_std": 18.656782150268555, "target_min": 36.497501373291016, "target_max": 134.8779296875, "imag_reward_mean": 0.20214928686618805, "imag_reward_std": 0.5755178332328796, "imag_reward_min": -1.7023086229528417e-07, "imag_reward_max": 2.003617286682129, "imag_action_mean": 0.008751324377954006, "imag_action_std": 0.8276639580726624, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.5925899744033813, "actor_loss": -0.016885636374354362, "actor_grad_norm": 0.11790701746940613, "value_loss": 1.0855926275253296, "value_grad_norm": 0.637718141078949, "update_count": 22599.0, "fps": 6.842437976137113}
+{"step": 96000, "dataset_size": 48000.0, "train_return": 279.0, "train_length": 500.0, "train_episodes": 96.0}
+{"step": 96000, "dataset_size": 48000.0, "train_return": 278.0, "train_length": 500.0, "train_episodes": 96.0}
+{"step": 96000, "dataset_size": 48000.0, "train_return": 282.0, "train_length": 500.0, "train_episodes": 96.0}
+{"step": 96000, "dataset_size": 48000.0, "train_return": 287.0, "train_length": 500.0, "train_episodes": 96.0}
+{"step": 100000, "dataset_size": 50000.0, "train_return": 233.0, "train_length": 500.0, "train_episodes": 100.0}
+{"step": 100000, "dataset_size": 50000.0, "train_return": 266.0, "train_length": 500.0, "train_episodes": 100.0}
+{"step": 100000, "dataset_size": 50000.0, "train_return": 286.0, "train_length": 500.0, "train_episodes": 100.0}
+{"step": 100000, "dataset_size": 50000.0, "train_return": 263.0, "train_length": 500.0, "train_episodes": 100.0}
+{"step": 104000, "dataset_size": 52000.0, "train_return": 339.0, "train_length": 500.0, "train_episodes": 104.0}
+{"step": 104000, "dataset_size": 52000.0, "train_return": 385.0, "train_length": 500.0, "train_episodes": 104.0}
+{"step": 104000, "dataset_size": 52000.0, "train_return": 348.0, "train_length": 500.0, "train_episodes": 104.0}
+{"step": 104000, "dataset_size": 52000.0, "train_return": 321.0, "train_length": 500.0, "train_episodes": 104.0}
+{"step": 105000, "eval_return": 575.0609313964844, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 105000, "source_eval_return": 538.8723754882812, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 16.48087501525879}
+{"step": 105000}
+{"step": 105000, "eval_return": 467.9, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 105000, "model_loss": 2.0335018634796143, "model_grad_norm": 7.491276741027832, "image_loss": 0.5554605722427368, "reward_loss": 0.028487570583820343, "cont_loss": 1.566913092332367e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.4159224033355713, "rep_loss": 2.4159224033355713, "kl": 2.157811403274536, "prior_ent": 44.152923583984375, "post_ent": 41.925193786621094, "normed_target_mean": 0.5594524145126343, "normed_target_std": 0.28133341670036316, "normed_target_min": -0.15026716887950897, "normed_target_max": 1.3024048805236816, "EMA_005": 61.70722579956055, "EMA_095": 145.42681884765625, "value_mean": 107.37325286865234, "value_std": 22.69244956970215, "value_min": 44.12428283691406, "value_max": 159.32383728027344, "target_mean": 108.53620147705078, "target_std": 23.54854393005371, "target_min": 49.196815490722656, "target_max": 170.72352600097656, "imag_reward_mean": 0.23760239779949188, "imag_reward_std": 0.6208082437515259, "imag_reward_min": -1.8005371771323553e-07, "imag_reward_max": 2.0029988288879395, "imag_action_mean": 0.020927459001541138, "imag_action_std": 0.8234773278236389, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.5830795168876648, "actor_loss": -0.013541575521230698, "actor_grad_norm": 0.11613982170820236, "value_loss": 1.0604089498519897, "value_grad_norm": 0.6251423358917236, "update_count": 25099.0, "fps": 6.849731334197669}
+{"step": 108000, "dataset_size": 54000.0, "train_return": 349.0, "train_length": 500.0, "train_episodes": 108.0}
+{"step": 108000, "dataset_size": 54000.0, "train_return": 322.0, "train_length": 500.0, "train_episodes": 108.0}
+{"step": 108000, "dataset_size": 54000.0, "train_return": 347.0, "train_length": 500.0, "train_episodes": 108.0}
+{"step": 108000, "dataset_size": 54000.0, "train_return": 268.0, "train_length": 500.0, "train_episodes": 108.0}
+{"step": 112000, "dataset_size": 56000.0, "train_return": 469.0, "train_length": 500.0, "train_episodes": 112.0}
+{"step": 112000, "dataset_size": 56000.0, "train_return": 722.0, "train_length": 500.0, "train_episodes": 112.0}
+{"step": 112000, "dataset_size": 56000.0, "train_return": 735.0, "train_length": 500.0, "train_episodes": 112.0}
+{"step": 112000, "dataset_size": 56000.0, "train_return": 748.0, "train_length": 500.0, "train_episodes": 112.0}
+{"step": 115000, "eval_return": 779.0074462890625, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 115000, "source_eval_return": 776.6810302734375, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 15.787101745605469}
+{"step": 115000}
+{"step": 115000, "eval_return": 757.6, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 115000, "model_loss": 1.9994478225708008, "model_grad_norm": 7.587489128112793, "image_loss": 0.5424683094024658, "reward_loss": 0.03170740231871605, "cont_loss": 1.6258329751939193e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.375452995300293, "rep_loss": 2.375452995300293, "kl": 2.1074769496917725, "prior_ent": 44.33181381225586, "post_ent": 42.157466888427734, "normed_target_mean": 0.5418713092803955, "normed_target_std": 0.28220224380493164, "normed_target_min": -0.14900758862495422, "normed_target_max": 1.2571725845336914, "EMA_005": 84.51850128173828, "EMA_095": 184.780517578125, "value_mean": 137.33120727539062, "value_std": 27.25829315185547, "value_min": 61.18736267089844, "value_max": 199.86251831054688, "target_mean": 138.75851440429688, "target_std": 28.299739837646484, "target_min": 69.5555191040039, "target_max": 210.34127807617188, "imag_reward_mean": 0.28652188181877136, "imag_reward_std": 0.6733413934707642, "imag_reward_min": -1.8329620843360317e-07, "imag_reward_max": 2.00264835357666, "imag_action_mean": 0.011036757379770279, "imag_action_std": 0.8175898790359497, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.597752571105957, "actor_loss": -0.013814727775752544, "actor_grad_norm": 0.16433735191822052, "value_loss": 1.0423297882080078, "value_grad_norm": 0.6149225831031799, "update_count": 27599.0, "fps": 6.818657674900436}
+{"step": 116000, "dataset_size": 58000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 116.0}
+{"step": 116000, "dataset_size": 58000.0, "train_return": 756.0, "train_length": 500.0, "train_episodes": 116.0}
+{"step": 116000, "dataset_size": 58000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 116.0}
+{"step": 116000, "dataset_size": 58000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 116.0}
+{"step": 120000, "dataset_size": 60000.0, "train_return": 604.0, "train_length": 500.0, "train_episodes": 120.0}
+{"step": 120000, "dataset_size": 60000.0, "train_return": 753.0, "train_length": 500.0, "train_episodes": 120.0}
+{"step": 120000, "dataset_size": 60000.0, "train_return": 605.0, "train_length": 500.0, "train_episodes": 120.0}
+{"step": 120000, "dataset_size": 60000.0, "train_return": 752.0, "train_length": 500.0, "train_episodes": 120.0}
+{"step": 124000, "dataset_size": 62000.0, "train_return": 471.0, "train_length": 500.0, "train_episodes": 124.0}
+{"step": 124000, "dataset_size": 62000.0, "train_return": 604.0, "train_length": 500.0, "train_episodes": 124.0}
+{"step": 124000, "dataset_size": 62000.0, "train_return": 612.0, "train_length": 500.0, "train_episodes": 124.0}
+{"step": 124000, "dataset_size": 62000.0, "train_return": 610.0, "train_length": 500.0, "train_episodes": 124.0}
+{"step": 125000, "eval_return": 672.9854858398437, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 125000, "source_eval_return": 581.3470458984375, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 17.62071990966797}
+{"step": 125000}
+{"step": 125000, "eval_return": 673.7, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 125000, "model_loss": 1.9606894254684448, "model_grad_norm": 7.4859795570373535, "image_loss": 0.5258201360702515, "reward_loss": 0.035757098346948624, "cont_loss": 1.247525867331678e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.3318533897399902, "rep_loss": 2.3318533897399902, "kl": 2.0527524948120117, "prior_ent": 44.38026809692383, "post_ent": 42.266563415527344, "normed_target_mean": 0.48259052634239197, "normed_target_std": 0.27882373332977295, "normed_target_min": -0.13519248366355896, "normed_target_max": 1.1681861877441406, "EMA_005": 110.12137603759766, "EMA_095": 246.548095703125, "value_mean": 173.74964904785156, "value_std": 36.1829833984375, "value_min": 83.60486602783203, "value_max": 259.4721374511719, "target_mean": 175.6970977783203, "target_std": 38.04092025756836, "target_min": 91.79429626464844, "target_max": 269.18817138671875, "imag_reward_mean": 0.3778488039970398, "imag_reward_std": 0.7531070113182068, "imag_reward_min": -1.7633438176289928e-07, "imag_reward_max": 2.0023581981658936, "imag_action_mean": 0.008660264313220978, "imag_action_std": 0.8006328344345093, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.5690761804580688, "actor_loss": -0.013856660574674606, "actor_grad_norm": 0.2264624983072281, "value_loss": 1.0553505420684814, "value_grad_norm": 0.7081268429756165, "update_count": 30099.0, "fps": 6.820381439840378}
+{"step": 128000, "dataset_size": 64000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 128.0}
+{"step": 128000, "dataset_size": 64000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 128.0}
+{"step": 128000, "dataset_size": 64000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 128.0}
+{"step": 128000, "dataset_size": 64000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 128.0}
+{"step": 132000, "dataset_size": 66000.0, "train_return": 743.0, "train_length": 500.0, "train_episodes": 132.0}
+{"step": 132000, "dataset_size": 66000.0, "train_return": 750.0, "train_length": 500.0, "train_episodes": 132.0}
+{"step": 132000, "dataset_size": 66000.0, "train_return": 749.0, "train_length": 500.0, "train_episodes": 132.0}
+{"step": 132000, "dataset_size": 66000.0, "train_return": 752.0, "train_length": 500.0, "train_episodes": 132.0}
+{"step": 135000, "eval_return": 788.8712829589844, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 135000, "source_eval_return": 789.3612060546875, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 18.366897583007812}
+{"step": 135000}
+{"step": 135000, "eval_return": 727.3, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 135000, "model_loss": 1.9288699626922607, "model_grad_norm": 7.511291980743408, "image_loss": 0.5138885378837585, "reward_loss": 0.03878256306052208, "cont_loss": 1.2381134312233755e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.2936630249023438, "rep_loss": 2.2936630249023438, "kl": 2.005117177963257, "prior_ent": 44.35111999511719, "post_ent": 42.29328918457031, "normed_target_mean": 0.464311808347702, "normed_target_std": 0.28868505358695984, "normed_target_min": -0.11649733036756516, "normed_target_max": 1.1105619668960571, "EMA_005": 138.46832275390625, "EMA_095": 322.8380126953125, "value_mean": 221.23477172851562, "value_std": 50.93905258178711, "value_min": 103.98100280761719, "value_max": 335.1800231933594, "target_mean": 224.11497497558594, "target_std": 53.292442321777344, "target_min": 117.13680267333984, "target_max": 342.9515075683594, "imag_reward_mean": 0.43519940972328186, "imag_reward_std": 0.7944090962409973, "imag_reward_min": -1.869678527555152e-07, "imag_reward_max": 2.0021286010742188, "imag_action_mean": 0.006673282012343407, "imag_action_std": 0.7892754673957825, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.5394099354743958, "actor_loss": -0.015258227474987507, "actor_grad_norm": 0.24813154339790344, "value_loss": 1.0799466371536255, "value_grad_norm": 0.7828460931777954, "update_count": 32599.0, "fps": 6.846125898137986}
+{"step": 136000, "dataset_size": 68000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 136.0}
+{"step": 136000, "dataset_size": 68000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 136.0}
+{"step": 136000, "dataset_size": 68000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 136.0}
+{"step": 136000, "dataset_size": 68000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 136.0}
+{"step": 140000, "dataset_size": 70000.0, "train_return": 755.0, "train_length": 500.0, "train_episodes": 140.0}
+{"step": 140000, "dataset_size": 70000.0, "train_return": 755.0, "train_length": 500.0, "train_episodes": 140.0}
+{"step": 140000, "dataset_size": 70000.0, "train_return": 761.0, "train_length": 500.0, "train_episodes": 140.0}
+{"step": 140000, "dataset_size": 70000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 140.0}
+{"step": 144000, "dataset_size": 72000.0, "train_return": 752.0, "train_length": 500.0, "train_episodes": 144.0}
+{"step": 144000, "dataset_size": 72000.0, "train_return": 752.0, "train_length": 500.0, "train_episodes": 144.0}
+{"step": 144000, "dataset_size": 72000.0, "train_return": 752.0, "train_length": 500.0, "train_episodes": 144.0}
+{"step": 144000, "dataset_size": 72000.0, "train_return": 736.0, "train_length": 500.0, "train_episodes": 144.0}
+{"step": 145000, "eval_return": 787.8432373046875, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 145000, "source_eval_return": 787.4429931640625, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 18.969051361083984}
+{"step": 145000}
+{"step": 145000, "eval_return": 759.0, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 145000, "model_loss": 1.8837034702301025, "model_grad_norm": 7.560396194458008, "image_loss": 0.49821141362190247, "reward_loss": 0.04273749887943268, "cont_loss": 1.0309398300323291e-11, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.2379250526428223, "rep_loss": 2.2379250526428223, "kl": 1.9372681379318237, "prior_ent": 44.2411994934082, "post_ent": 42.253849029541016, "normed_target_mean": 0.4968032240867615, "normed_target_std": 0.3031651973724365, "normed_target_min": -0.1150902807712555, "normed_target_max": 1.04787015914917, "EMA_005": 175.96485900878906, "EMA_095": 420.8698425292969, "value_mean": 294.1123352050781, "value_std": 72.20646667480469, "value_min": 130.66729736328125, "value_max": 426.82574462890625, "target_mean": 297.89215087890625, "target_std": 74.3039779663086, "target_min": 147.72909545898438, "target_max": 432.4572448730469, "imag_reward_mean": 0.5226925015449524, "imag_reward_std": 0.8471875190734863, "imag_reward_min": -1.9216537339161732e-07, "imag_reward_max": 2.001922369003296, "imag_action_mean": -6.368289177771658e-05, "imag_action_std": 0.7641627192497253, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.5283949375152588, "actor_loss": -0.015090268105268478, "actor_grad_norm": 0.20176443457603455, "value_loss": 1.0540724992752075, "value_grad_norm": 0.699942409992218, "update_count": 35099.0, "fps": 6.8300985899959255}
+{"step": 148000, "dataset_size": 74000.0, "train_return": 748.0, "train_length": 500.0, "train_episodes": 148.0}
+{"step": 148000, "dataset_size": 74000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 148.0}
+{"step": 148000, "dataset_size": 74000.0, "train_return": 750.0, "train_length": 500.0, "train_episodes": 148.0}
+{"step": 148000, "dataset_size": 74000.0, "train_return": 750.0, "train_length": 500.0, "train_episodes": 148.0}
+{"step": 152000, "dataset_size": 76000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 152.0}
+{"step": 152000, "dataset_size": 76000.0, "train_return": 751.0, "train_length": 500.0, "train_episodes": 152.0}
+{"step": 152000, "dataset_size": 76000.0, "train_return": 756.0, "train_length": 500.0, "train_episodes": 152.0}
+{"step": 152000, "dataset_size": 76000.0, "train_return": 754.0, "train_length": 500.0, "train_episodes": 152.0}
+{"step": 155000, "eval_return": 791.4694763183594, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 155000, "source_eval_return": 792.3577270507812, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 18.809059143066406}
+{"step": 155000}
+{"step": 155000, "eval_return": 762.2, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 155000, "model_loss": 1.8555375337600708, "model_grad_norm": 7.71139669418335, "image_loss": 0.48707157373428345, "reward_loss": 0.04536271467804909, "cont_loss": 8.53340835493821e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.205171585083008, "rep_loss": 2.205171585083008, "kl": 1.8967972993850708, "prior_ent": 44.08970642089844, "post_ent": 42.150367736816406, "normed_target_mean": 0.5719022750854492, "normed_target_std": 0.30634525418281555, "normed_target_min": -0.1727268099784851, "normed_target_max": 1.0318328142166138, "EMA_005": 218.0272216796875, "EMA_095": 502.56280517578125, "value_mean": 377.2221374511719, "value_std": 85.86558532714844, "value_min": 150.1990966796875, "value_max": 509.92449951171875, "target_mean": 380.8038635253906, "target_std": 87.19290924072266, "target_min": 168.8339080810547, "target_max": 511.5444641113281, "imag_reward_mean": 0.5803273320198059, "imag_reward_std": 0.8763366937637329, "imag_reward_min": -1.91497804280516e-07, "imag_reward_max": 2.0017499923706055, "imag_action_mean": 0.004548839293420315, "imag_action_std": 0.7602234482765198, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.4390294849872589, "actor_loss": -0.012319618836045265, "actor_grad_norm": 0.17638593912124634, "value_loss": 1.0240392684936523, "value_grad_norm": 0.5593743324279785, "update_count": 37599.0, "fps": 6.833133746190556}
+{"step": 156000, "dataset_size": 78000.0, "train_return": 747.0, "train_length": 500.0, "train_episodes": 156.0}
+{"step": 156000, "dataset_size": 78000.0, "train_return": 753.0, "train_length": 500.0, "train_episodes": 156.0}
+{"step": 156000, "dataset_size": 78000.0, "train_return": 747.0, "train_length": 500.0, "train_episodes": 156.0}
+{"step": 156000, "dataset_size": 78000.0, "train_return": 753.0, "train_length": 500.0, "train_episodes": 156.0}
+{"step": 160000, "dataset_size": 80000.0, "train_return": 754.0, "train_length": 500.0, "train_episodes": 160.0}
+{"step": 160000, "dataset_size": 80000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 160.0}
+{"step": 160000, "dataset_size": 80000.0, "train_return": 754.0, "train_length": 500.0, "train_episodes": 160.0}
+{"step": 160000, "dataset_size": 80000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 160.0}
+{"step": 164000, "dataset_size": 82000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 164.0}
+{"step": 164000, "dataset_size": 82000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 164.0}
+{"step": 164000, "dataset_size": 82000.0, "train_return": 755.0, "train_length": 500.0, "train_episodes": 164.0}
+{"step": 164000, "dataset_size": 82000.0, "train_return": 755.0, "train_length": 500.0, "train_episodes": 164.0}
+{"step": 165000, "eval_return": 791.643701171875, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 165000, "source_eval_return": 792.6421508789062, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 19.73163604736328}
+{"step": 165000}
+{"step": 165000, "eval_return": 763.0, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 165000, "model_loss": 1.8224538564682007, "model_grad_norm": 7.385788917541504, "image_loss": 0.47470009326934814, "reward_loss": 0.04832087829709053, "cont_loss": 8.432341630504325e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.1657211780548096, "rep_loss": 2.1657211780548096, "kl": 1.8476935625076294, "prior_ent": 43.948829650878906, "post_ent": 42.059688568115234, "normed_target_mean": 0.6030539870262146, "normed_target_std": 0.31208574771881104, "normed_target_min": -0.16533812880516052, "normed_target_max": 1.0262882709503174, "EMA_005": 284.68035888671875, "EMA_095": 569.5421752929688, "value_mean": 453.7239990234375, "value_std": 88.23541259765625, "value_min": 224.85629272460938, "value_max": 579.113525390625, "target_mean": 456.4558410644531, "target_std": 88.90809631347656, "target_min": 237.5478057861328, "target_max": 577.01123046875, "imag_reward_mean": 0.647270917892456, "imag_reward_std": 0.9061045050621033, "imag_reward_min": -1.8086433328790008e-07, "imag_reward_max": 2.0017027854919434, "imag_action_mean": -0.007367515470832586, "imag_action_std": 0.7457206845283508, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.5347277522087097, "actor_loss": -0.009294277988374233, "actor_grad_norm": 0.19653141498565674, "value_loss": 1.0185532569885254, "value_grad_norm": 0.4476717710494995, "update_count": 40099.0, "fps": 6.816171663821022}
+{"step": 168000, "dataset_size": 84000.0, "train_return": 749.0, "train_length": 500.0, "train_episodes": 168.0}
+{"step": 168000, "dataset_size": 84000.0, "train_return": 753.0, "train_length": 500.0, "train_episodes": 168.0}
+{"step": 168000, "dataset_size": 84000.0, "train_return": 748.0, "train_length": 500.0, "train_episodes": 168.0}
+{"step": 168000, "dataset_size": 84000.0, "train_return": 709.0, "train_length": 500.0, "train_episodes": 168.0}
+{"step": 172000, "dataset_size": 86000.0, "train_return": 756.0, "train_length": 500.0, "train_episodes": 172.0}
+{"step": 172000, "dataset_size": 86000.0, "train_return": 754.0, "train_length": 500.0, "train_episodes": 172.0}
+{"step": 172000, "dataset_size": 86000.0, "train_return": 752.0, "train_length": 500.0, "train_episodes": 172.0}
+{"step": 172000, "dataset_size": 86000.0, "train_return": 756.0, "train_length": 500.0, "train_episodes": 172.0}
+{"step": 175000, "eval_return": 781.1753723144532, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 175000, "source_eval_return": 785.0120849609375, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 19.29486083984375}
+{"step": 175000}
+{"step": 175000, "eval_return": 758.2, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 175000, "model_loss": 1.7951457500457764, "model_grad_norm": 7.258148670196533, "image_loss": 0.4641176760196686, "reward_loss": 0.050476498901844025, "cont_loss": 9.040492313094894e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.1342530250549316, "rep_loss": 2.1342530250549316, "kl": 1.8082367181777954, "prior_ent": 43.722511291503906, "post_ent": 41.87903594970703, "normed_target_mean": 0.6081975698471069, "normed_target_std": 0.3215317726135254, "normed_target_min": -0.16009140014648438, "normed_target_max": 1.0142393112182617, "EMA_005": 352.6783447265625, "EMA_095": 623.6477661132812, "value_mean": 515.621826171875, "value_std": 86.79527282714844, "value_min": 297.335205078125, "value_max": 628.21240234375, "target_mean": 517.4191284179688, "target_std": 87.12891387939453, "target_min": 309.2972106933594, "target_max": 627.54638671875, "imag_reward_mean": 0.6939911246299744, "imag_reward_std": 0.9211986064910889, "imag_reward_min": -1.6608238695425825e-07, "imag_reward_max": 2.0015511512756348, "imag_action_mean": -0.013760256581008434, "imag_action_std": 0.7401649355888367, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.49599531292915344, "actor_loss": -0.006365164648741484, "actor_grad_norm": 0.14467671513557434, "value_loss": 0.9497109651565552, "value_grad_norm": 0.3480096161365509, "update_count": 42599.0, "fps": 6.809272133854303}
+{"step": 176000, "dataset_size": 88000.0, "train_return": 737.0, "train_length": 500.0, "train_episodes": 176.0}
+{"step": 176000, "dataset_size": 88000.0, "train_return": 744.0, "train_length": 500.0, "train_episodes": 176.0}
+{"step": 176000, "dataset_size": 88000.0, "train_return": 748.0, "train_length": 500.0, "train_episodes": 176.0}
+{"step": 176000, "dataset_size": 88000.0, "train_return": 755.0, "train_length": 500.0, "train_episodes": 176.0}
+{"step": 180000, "dataset_size": 90000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 180.0}
+{"step": 180000, "dataset_size": 90000.0, "train_return": 745.0, "train_length": 500.0, "train_episodes": 180.0}
+{"step": 180000, "dataset_size": 90000.0, "train_return": 752.0, "train_length": 500.0, "train_episodes": 180.0}
+{"step": 180000, "dataset_size": 90000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 180.0}
+{"step": 184000, "dataset_size": 92000.0, "train_return": 749.0, "train_length": 500.0, "train_episodes": 184.0}
+{"step": 184000, "dataset_size": 92000.0, "train_return": 751.0, "train_length": 500.0, "train_episodes": 184.0}
+{"step": 184000, "dataset_size": 92000.0, "train_return": 753.0, "train_length": 500.0, "train_episodes": 184.0}
+{"step": 184000, "dataset_size": 92000.0, "train_return": 751.0, "train_length": 500.0, "train_episodes": 184.0}
+{"step": 185000, "eval_return": 783.3844543457031, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 185000, "source_eval_return": 784.6489868164062, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 19.301122665405273}
+{"step": 185000}
+{"step": 185000, "eval_return": 759.4, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 185000, "model_loss": 1.7634871006011963, "model_grad_norm": 7.363282680511475, "image_loss": 0.4523245692253113, "reward_loss": 0.052573926746845245, "cont_loss": 7.592119641297579e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.0976481437683105, "rep_loss": 2.0976481437683105, "kl": 1.7642275094985962, "prior_ent": 43.52895736694336, "post_ent": 41.72836685180664, "normed_target_mean": 0.6383470296859741, "normed_target_std": 0.32161545753479004, "normed_target_min": -0.21647216379642487, "normed_target_max": 1.0030364990234375, "EMA_005": 393.5999450683594, "EMA_095": 636.895263671875, "value_mean": 548.0147705078125, "value_std": 77.98798370361328, "value_min": 329.26397705078125, "value_max": 637.426513671875, "target_mean": 548.8744506835938, "target_std": 78.25534057617188, "target_min": 340.99517822265625, "target_max": 637.63232421875, "imag_reward_mean": 0.7410516738891602, "imag_reward_std": 0.9364570379257202, "imag_reward_min": -1.5082359539064782e-07, "imag_reward_max": 2.0014731884002686, "imag_action_mean": -0.031186694279313087, "imag_action_std": 0.7517983317375183, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.3660585284233093, "actor_loss": -0.003358877496793866, "actor_grad_norm": 0.10912489891052246, "value_loss": 0.7091541290283203, "value_grad_norm": 0.27897098660469055, "update_count": 45099.0, "fps": 6.831926246882386}
+{"step": 188000, "dataset_size": 94000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 188.0}
+{"step": 188000, "dataset_size": 94000.0, "train_return": 755.0, "train_length": 500.0, "train_episodes": 188.0}
+{"step": 188000, "dataset_size": 94000.0, "train_return": 756.0, "train_length": 500.0, "train_episodes": 188.0}
+{"step": 188000, "dataset_size": 94000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 188.0}
+{"step": 192000, "dataset_size": 96000.0, "train_return": 752.0, "train_length": 500.0, "train_episodes": 192.0}
+{"step": 192000, "dataset_size": 96000.0, "train_return": 752.0, "train_length": 500.0, "train_episodes": 192.0}
+{"step": 192000, "dataset_size": 96000.0, "train_return": 753.0, "train_length": 500.0, "train_episodes": 192.0}
+{"step": 192000, "dataset_size": 96000.0, "train_return": 750.0, "train_length": 500.0, "train_episodes": 192.0}
+{"step": 195000, "eval_return": 790.3423217773437, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 195000, "source_eval_return": 791.5560302734375, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 18.673599243164062}
+{"step": 195000}
+{"step": 195000, "eval_return": 759.5, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 195000, "model_loss": 1.7377597093582153, "model_grad_norm": 7.378767013549805, "image_loss": 0.443920373916626, "reward_loss": 0.054153215140104294, "cont_loss": 6.1869597986485836e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.066143751144409, "rep_loss": 2.066143751144409, "kl": 1.7264034748077393, "prior_ent": 43.30781173706055, "post_ent": 41.550601959228516, "normed_target_mean": 0.6447478532791138, "normed_target_std": 0.3239649832248688, "normed_target_min": -0.23129257559776306, "normed_target_max": 1.0126136541366577, "EMA_005": 410.0180358886719, "EMA_095": 645.3870849609375, "value_mean": 561.2053833007812, "value_std": 76.01582336425781, "value_min": 333.850341796875, "value_max": 651.1668701171875, "target_mean": 561.7747192382812, "target_std": 76.2541275024414, "target_min": 355.5589599609375, "target_max": 648.34912109375, "imag_reward_mean": 0.7848621010780334, "imag_reward_std": 0.9458670616149902, "imag_reward_min": -1.5001296560512856e-07, "imag_reward_max": 2.0014195442199707, "imag_action_mean": -0.011936070397496223, "imag_action_std": 0.7286178469657898, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.4325433671474457, "actor_loss": -0.002256025094538927, "actor_grad_norm": 0.10938762128353119, "value_loss": 0.8016943335533142, "value_grad_norm": 0.22999629378318787, "update_count": 47599.0, "fps": 6.83920445233256}
+{"step": 196000, "dataset_size": 98000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 196.0}
+{"step": 196000, "dataset_size": 98000.0, "train_return": 752.0, "train_length": 500.0, "train_episodes": 196.0}
+{"step": 196000, "dataset_size": 98000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 196.0}
+{"step": 196000, "dataset_size": 98000.0, "train_return": 752.0, "train_length": 500.0, "train_episodes": 196.0}
+{"step": 200000, "dataset_size": 100000.0, "train_return": 750.0, "train_length": 500.0, "train_episodes": 200.0}
+{"step": 200000, "dataset_size": 100000.0, "train_return": 753.0, "train_length": 500.0, "train_episodes": 200.0}
+{"step": 200000, "dataset_size": 100000.0, "train_return": 754.0, "train_length": 500.0, "train_episodes": 200.0}
+{"step": 200000, "dataset_size": 100000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 200.0}
+{"step": 204000, "dataset_size": 102000.0, "train_return": 761.0, "train_length": 500.0, "train_episodes": 204.0}
+{"step": 204000, "dataset_size": 102000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 204.0}
+{"step": 204000, "dataset_size": 102000.0, "train_return": 748.0, "train_length": 500.0, "train_episodes": 204.0}
+{"step": 204000, "dataset_size": 102000.0, "train_return": 761.0, "train_length": 500.0, "train_episodes": 204.0}
+{"step": 205000, "eval_return": 793.523046875, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 205000, "source_eval_return": 793.9121704101562, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 21.021902084350586}
+{"step": 205000}
+{"step": 205000, "eval_return": 763.6, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 205000, "model_loss": 1.7184550762176514, "model_grad_norm": 7.380924224853516, "image_loss": 0.43678992986679077, "reward_loss": 0.05528285354375839, "cont_loss": 5.610639990799582e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.0439698696136475, "rep_loss": 2.0439698696136475, "kl": 1.6994011402130127, "prior_ent": 43.20761489868164, "post_ent": 41.47369384765625, "normed_target_mean": 0.6374649405479431, "normed_target_std": 0.32646435499191284, "normed_target_min": -0.20862744748592377, "normed_target_max": 1.0324320793151855, "EMA_005": 425.3174133300781, "EMA_095": 657.4612426757812, "value_mean": 572.7811889648438, "value_std": 75.56944274902344, "value_min": 364.0090637207031, "value_max": 667.993896484375, "target_mean": 573.296630859375, "target_std": 75.79713439941406, "target_min": 376.833740234375, "target_max": 664.9852905273438, "imag_reward_mean": 0.8101471662521362, "imag_reward_std": 0.9515995979309082, "imag_reward_min": -1.4081001609156374e-07, "imag_reward_max": 2.0012824535369873, "imag_action_mean": -0.016023248434066772, "imag_action_std": 0.7317430973052979, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.3642156720161438, "actor_loss": -0.002078630495816469, "actor_grad_norm": 0.11781389266252518, "value_loss": 0.9322327971458435, "value_grad_norm": 0.22220253944396973, "update_count": 50099.0, "fps": 6.843738667954665}
+{"step": 208000, "dataset_size": 104000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 208.0}
+{"step": 208000, "dataset_size": 104000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 208.0}
+{"step": 208000, "dataset_size": 104000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 208.0}
+{"step": 208000, "dataset_size": 104000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 208.0}
+{"step": 212000, "dataset_size": 106000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 212.0}
+{"step": 212000, "dataset_size": 106000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 212.0}
+{"step": 212000, "dataset_size": 106000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 212.0}
+{"step": 212000, "dataset_size": 106000.0, "train_return": 754.0, "train_length": 500.0, "train_episodes": 212.0}
+{"step": 215000, "eval_return": 788.0614196777344, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 215000, "source_eval_return": 790.5780029296875, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 20.528688430786133}
+{"step": 215000}
+{"step": 215000, "eval_return": 761.3, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 215000, "model_loss": 1.7005881071090698, "model_grad_norm": 7.3994975090026855, "image_loss": 0.42980849742889404, "reward_loss": 0.05747821182012558, "cont_loss": 5.78074177068344e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 2.022169351577759, "rep_loss": 2.022169351577759, "kl": 1.6720050573349, "prior_ent": 43.05598068237305, "post_ent": 41.354312896728516, "normed_target_mean": 0.64095139503479, "normed_target_std": 0.3319549858570099, "normed_target_min": -0.22316254675388336, "normed_target_max": 1.0269463062286377, "EMA_005": 444.3135070800781, "EMA_095": 663.13232421875, "value_mean": 584.2200317382812, "value_std": 72.45802307128906, "value_min": 391.626220703125, "value_max": 672.7948608398438, "target_mean": 584.5582275390625, "target_std": 72.6364974975586, "target_min": 395.4746398925781, "target_max": 669.037109375, "imag_reward_mean": 0.8512927889823914, "imag_reward_std": 0.9586126804351807, "imag_reward_min": -1.4023780181560142e-07, "imag_reward_max": 2.0012569427490234, "imag_action_mean": -0.023010529577732086, "imag_action_std": 0.7469396591186523, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.31154224276542664, "actor_loss": -0.0014260876923799515, "actor_grad_norm": 0.11565393209457397, "value_loss": 0.9973982572555542, "value_grad_norm": 0.20568491518497467, "update_count": 52599.0, "fps": 6.7904155898506895}
+{"step": 216000, "dataset_size": 108000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 216.0}
+{"step": 216000, "dataset_size": 108000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 216.0}
+{"step": 216000, "dataset_size": 108000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 216.0}
+{"step": 216000, "dataset_size": 108000.0, "train_return": 755.0, "train_length": 500.0, "train_episodes": 216.0}
+{"step": 220000, "dataset_size": 110000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 220.0}
+{"step": 220000, "dataset_size": 110000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 220.0}
+{"step": 220000, "dataset_size": 110000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 220.0}
+{"step": 220000, "dataset_size": 110000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 220.0}
+{"step": 224000, "dataset_size": 112000.0, "train_return": 761.0, "train_length": 500.0, "train_episodes": 224.0}
+{"step": 224000, "dataset_size": 112000.0, "train_return": 756.0, "train_length": 500.0, "train_episodes": 224.0}
+{"step": 224000, "dataset_size": 112000.0, "train_return": 761.0, "train_length": 500.0, "train_episodes": 224.0}
+{"step": 224000, "dataset_size": 112000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 224.0}
+{"step": 225000, "eval_return": 790.4040344238281, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 225000, "source_eval_return": 790.66845703125, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 20.662843704223633}
+{"step": 225000}
+{"step": 225000, "eval_return": 763.5, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 225000, "model_loss": 1.676033616065979, "model_grad_norm": 7.319323539733887, "image_loss": 0.4200214445590973, "reward_loss": 0.059125639498233795, "cont_loss": 5.019441026016258e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 1.9948111772537231, "rep_loss": 1.9948111772537231, "kl": 1.6372838020324707, "prior_ent": 42.883872985839844, "post_ent": 41.21957015991211, "normed_target_mean": 0.6485824584960938, "normed_target_std": 0.3387003242969513, "normed_target_min": -0.22125740349292755, "normed_target_max": 1.0169545412063599, "EMA_005": 451.27105712890625, "EMA_095": 664.8199462890625, "value_mean": 589.5537719726562, "value_std": 72.12103271484375, "value_min": 399.591064453125, "value_max": 672.5184936523438, "target_mean": 589.7669677734375, "target_std": 72.33697509765625, "target_min": 403.97650146484375, "target_max": 668.4398803710938, "imag_reward_mean": 0.8885743021965027, "imag_reward_std": 0.9644821286201477, "imag_reward_min": -1.3017654509894783e-07, "imag_reward_max": 2.0012083053588867, "imag_action_mean": -0.02190530113875866, "imag_action_std": 0.7498737573623657, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.2675282061100006, "actor_loss": -0.0009030371438711882, "actor_grad_norm": 0.0981730967760086, "value_loss": 1.0245370864868164, "value_grad_norm": 0.18508650362491608, "update_count": 55099.0, "fps": 6.812060298862586}
+{"step": 228000, "dataset_size": 114000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 228.0}
+{"step": 228000, "dataset_size": 114000.0, "train_return": 755.0, "train_length": 500.0, "train_episodes": 228.0}
+{"step": 228000, "dataset_size": 114000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 228.0}
+{"step": 228000, "dataset_size": 114000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 228.0}
+{"step": 232000, "dataset_size": 116000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 232.0}
+{"step": 232000, "dataset_size": 116000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 232.0}
+{"step": 232000, "dataset_size": 116000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 232.0}
+{"step": 232000, "dataset_size": 116000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 232.0}
+{"step": 235000, "eval_return": 787.7305786132813, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 235000, "source_eval_return": 788.283935546875, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 20.892547607421875}
+{"step": 235000}
+{"step": 235000, "eval_return": 761.9, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 235000, "model_loss": 1.6604050397872925, "model_grad_norm": 7.126376628875732, "image_loss": 0.41487812995910645, "reward_loss": 0.06017783284187317, "cont_loss": 5.066428179767435e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 1.975581407546997, "rep_loss": 1.975581407546997, "kl": 1.614440679550171, "prior_ent": 42.65751266479492, "post_ent": 41.01820755004883, "normed_target_mean": 0.6564997434616089, "normed_target_std": 0.3419703245162964, "normed_target_min": -0.22811885178089142, "normed_target_max": 1.012545108795166, "EMA_005": 452.9079895019531, "EMA_095": 666.2730712890625, "value_mean": 592.8040161132812, "value_std": 72.7855453491211, "value_min": 399.09552001953125, "value_max": 672.84912109375, "target_mean": 592.9876708984375, "target_std": 72.9685287475586, "target_min": 404.2352294921875, "target_max": 668.9492797851562, "imag_reward_mean": 0.9129654169082642, "imag_reward_std": 0.9672210812568665, "imag_reward_min": -1.2812614613721962e-07, "imag_reward_max": 2.0012142658233643, "imag_action_mean": -0.02997356653213501, "imag_action_std": 0.7600966095924377, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.17783576250076294, "actor_loss": -0.0007933602319099009, "actor_grad_norm": 0.09542414546012878, "value_loss": 1.0421029329299927, "value_grad_norm": 0.17641325294971466, "update_count": 57599.0, "fps": 6.790489703897305}
+{"step": 236000, "dataset_size": 118000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 236.0}
+{"step": 236000, "dataset_size": 118000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 236.0}
+{"step": 236000, "dataset_size": 118000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 236.0}
+{"step": 236000, "dataset_size": 118000.0, "train_return": 756.0, "train_length": 500.0, "train_episodes": 236.0}
+{"step": 240000, "dataset_size": 120000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 240.0}
+{"step": 240000, "dataset_size": 120000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 240.0}
+{"step": 240000, "dataset_size": 120000.0, "train_return": 754.0, "train_length": 500.0, "train_episodes": 240.0}
+{"step": 240000, "dataset_size": 120000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 240.0}
+{"step": 244000, "dataset_size": 122000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 244.0}
+{"step": 244000, "dataset_size": 122000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 244.0}
+{"step": 244000, "dataset_size": 122000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 244.0}
+{"step": 244000, "dataset_size": 122000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 244.0}
+{"step": 245000, "eval_return": 785.9813354492187, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 245000, "source_eval_return": 789.1556396484375, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 21.64654541015625}
+{"step": 245000}
+{"step": 245000, "eval_return": 763.2, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 245000, "model_loss": 1.6478862762451172, "model_grad_norm": 7.161885738372803, "image_loss": 0.4102817475795746, "reward_loss": 0.061186451464891434, "cont_loss": 5.366360567721218e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 1.960696816444397, "rep_loss": 1.960696816444397, "kl": 1.5969511270523071, "prior_ent": 42.55598068237305, "post_ent": 40.93989562988281, "normed_target_mean": 0.6618716716766357, "normed_target_std": 0.34393641352653503, "normed_target_min": -0.22428588569164276, "normed_target_max": 1.009992003440857, "EMA_005": 451.38055419921875, "EMA_095": 666.9733276367188, "value_mean": 593.9696044921875, "value_std": 73.97836303710938, "value_min": 396.50653076171875, "value_max": 673.0112915039062, "target_mean": 594.0783081054688, "target_std": 74.16140747070312, "target_min": 403.0263977050781, "target_max": 669.1248779296875, "imag_reward_mean": 0.9368054866790771, "imag_reward_std": 0.9680914878845215, "imag_reward_min": -1.2631416268504836e-07, "imag_reward_max": 2.001223087310791, "imag_action_mean": -0.027981922030448914, "imag_action_std": 0.758094847202301, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.10757055878639221, "actor_loss": -0.00046654720790684223, "actor_grad_norm": 0.08443716913461685, "value_loss": 1.0577853918075562, "value_grad_norm": 0.17473547160625458, "update_count": 60099.0, "fps": 6.903679039012955}
+{"step": 248000, "dataset_size": 124000.0, "train_return": 756.0, "train_length": 500.0, "train_episodes": 248.0}
+{"step": 248000, "dataset_size": 124000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 248.0}
+{"step": 248000, "dataset_size": 124000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 248.0}
+{"step": 248000, "dataset_size": 124000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 248.0}
+{"step": 252000, "dataset_size": 126000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 252.0}
+{"step": 252000, "dataset_size": 126000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 252.0}
+{"step": 252000, "dataset_size": 126000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 252.0}
+{"step": 252000, "dataset_size": 126000.0, "train_return": 761.0, "train_length": 500.0, "train_episodes": 252.0}
+{"step": 255000, "eval_return": 795.0082702636719, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 255000, "source_eval_return": 795.8452758789062, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 21.22096824645996}
+{"step": 255000}
+{"step": 255000, "eval_return": 759.2, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 255000, "model_loss": 1.6295866966247559, "model_grad_norm": 7.273771286010742, "image_loss": 0.40313541889190674, "reward_loss": 0.06219767406582832, "cont_loss": 4.829068134953873e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 1.9404228925704956, "rep_loss": 1.9404228925704956, "kl": 1.5709854364395142, "prior_ent": 42.34975814819336, "post_ent": 40.75839614868164, "normed_target_mean": 0.673862874507904, "normed_target_std": 0.3423016667366028, "normed_target_min": -0.22312094271183014, "normed_target_max": 1.009829044342041, "EMA_005": 450.9638977050781, "EMA_095": 667.0883178710938, "value_mean": 596.4288330078125, "value_std": 73.8807601928711, "value_min": 399.1578674316406, "value_max": 672.8079223632812, "target_mean": 596.5899047851562, "target_std": 73.99207305908203, "target_min": 402.7165832519531, "target_max": 669.2120971679688, "imag_reward_mean": 0.9637337923049927, "imag_reward_std": 0.9695154428482056, "imag_reward_min": -1.22976302918687e-07, "imag_reward_max": 2.001175880432129, "imag_action_mean": -0.02256820723414421, "imag_action_std": 0.7490889430046082, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.08523159474134445, "actor_loss": -0.0007090124418027699, "actor_grad_norm": 0.08388274908065796, "value_loss": 1.0626062154769897, "value_grad_norm": 0.16285593807697296, "update_count": 62599.0, "fps": 6.78102553290803}
+{"step": 256000, "dataset_size": 128000.0, "train_return": 755.0, "train_length": 500.0, "train_episodes": 256.0}
+{"step": 256000, "dataset_size": 128000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 256.0}
+{"step": 256000, "dataset_size": 128000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 256.0}
+{"step": 256000, "dataset_size": 128000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 256.0}
+{"step": 260000, "dataset_size": 130000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 260.0}
+{"step": 260000, "dataset_size": 130000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 260.0}
+{"step": 260000, "dataset_size": 130000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 260.0}
+{"step": 260000, "dataset_size": 130000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 260.0}
+{"step": 264000, "dataset_size": 132000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 264.0}
+{"step": 264000, "dataset_size": 132000.0, "train_return": 761.0, "train_length": 500.0, "train_episodes": 264.0}
+{"step": 264000, "dataset_size": 132000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 264.0}
+{"step": 264000, "dataset_size": 132000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 264.0}
+{"step": 265000, "eval_return": 789.6127990722656, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 265000, "source_eval_return": 789.493896484375, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 20.991966247558594}
+{"step": 265000}
+{"step": 265000, "eval_return": 763.7, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 265000, "model_loss": 1.6168345212936401, "model_grad_norm": 7.100586891174316, "image_loss": 0.39899879693984985, "reward_loss": 0.06350840628147125, "cont_loss": 4.987462266098364e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 1.92387855052948, "rep_loss": 1.92387855052948, "kl": 1.5521550178527832, "prior_ent": 42.112056732177734, "post_ent": 40.540470123291016, "normed_target_mean": 0.6787785887718201, "normed_target_std": 0.34407269954681396, "normed_target_min": -0.2330228090286255, "normed_target_max": 1.0094342231750488, "EMA_005": 455.93145751953125, "EMA_095": 666.9454956054688, "value_mean": 599.04150390625, "value_std": 72.49942779541016, "value_min": 403.56768798828125, "value_max": 672.027587890625, "target_mean": 599.1619262695312, "target_std": 72.60956573486328, "target_min": 406.74560546875, "target_max": 668.9345703125, "imag_reward_mean": 0.9894389510154724, "imag_reward_std": 0.9716830253601074, "imag_reward_min": -1.1763572871359429e-07, "imag_reward_max": 2.001166343688965, "imag_action_mean": -0.022597528994083405, "imag_action_std": 0.7457032203674316, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.08136358857154846, "actor_loss": -0.000538105086889118, "actor_grad_norm": 0.0928090363740921, "value_loss": 1.0626397132873535, "value_grad_norm": 0.15148641169071198, "update_count": 65099.0, "fps": 6.884053800779487}
+{"step": 268000, "dataset_size": 134000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 268.0}
+{"step": 268000, "dataset_size": 134000.0, "train_return": 763.0, "train_length": 500.0, "train_episodes": 268.0}
+{"step": 268000, "dataset_size": 134000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 268.0}
+{"step": 268000, "dataset_size": 134000.0, "train_return": 746.0, "train_length": 500.0, "train_episodes": 268.0}
+{"step": 272000, "dataset_size": 136000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 272.0}
+{"step": 272000, "dataset_size": 136000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 272.0}
+{"step": 272000, "dataset_size": 136000.0, "train_return": 763.0, "train_length": 500.0, "train_episodes": 272.0}
+{"step": 272000, "dataset_size": 136000.0, "train_return": 763.0, "train_length": 500.0, "train_episodes": 272.0}
+{"step": 275000, "eval_return": 774.1578674316406, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 275000, "source_eval_return": 777.6961669921875, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 21.35727310180664}
+{"step": 275000}
+{"step": 275000, "eval_return": 761.7, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 275000, "model_loss": 1.606606125831604, "model_grad_norm": 6.968995094299316, "image_loss": 0.3948371708393097, "reward_loss": 0.06421416252851486, "cont_loss": 4.225057369938723e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 1.912591814994812, "rep_loss": 1.912591814994812, "kl": 1.537763237953186, "prior_ent": 41.9098014831543, "post_ent": 40.35288619995117, "normed_target_mean": 0.6809031963348389, "normed_target_std": 0.34576794505119324, "normed_target_min": -0.23274877667427063, "normed_target_max": 1.0082453489303589, "EMA_005": 458.9805908203125, "EMA_095": 667.6793212890625, "value_mean": 600.9879150390625, "value_std": 72.01500701904297, "value_min": 406.1835632324219, "value_max": 672.3406982421875, "target_mean": 601.0847778320312, "target_std": 72.17110443115234, "target_min": 410.37774658203125, "target_max": 669.3975219726562, "imag_reward_mean": 1.0074150562286377, "imag_reward_std": 0.9707140922546387, "imag_reward_min": -1.1701583702006246e-07, "imag_reward_max": 2.0011277198791504, "imag_action_mean": -0.02502986416220665, "imag_action_std": 0.7484937310218811, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.06346292793750763, "actor_loss": -0.0004380608443170786, "actor_grad_norm": 0.10606889426708221, "value_loss": 1.0674351453781128, "value_grad_norm": 0.14445041120052338, "update_count": 67599.0, "fps": 6.7767522147611805}
+{"step": 276000, "dataset_size": 138000.0, "train_return": 761.0, "train_length": 500.0, "train_episodes": 276.0}
+{"step": 276000, "dataset_size": 138000.0, "train_return": 761.0, "train_length": 500.0, "train_episodes": 276.0}
+{"step": 276000, "dataset_size": 138000.0, "train_return": 764.0, "train_length": 500.0, "train_episodes": 276.0}
+{"step": 276000, "dataset_size": 138000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 276.0}
+{"step": 280000, "dataset_size": 140000.0, "train_return": 745.0, "train_length": 500.0, "train_episodes": 280.0}
+{"step": 280000, "dataset_size": 140000.0, "train_return": 763.0, "train_length": 500.0, "train_episodes": 280.0}
+{"step": 280000, "dataset_size": 140000.0, "train_return": 749.0, "train_length": 500.0, "train_episodes": 280.0}
+{"step": 280000, "dataset_size": 140000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 280.0}
+{"step": 284000, "dataset_size": 142000.0, "train_return": 763.0, "train_length": 500.0, "train_episodes": 284.0}
+{"step": 284000, "dataset_size": 142000.0, "train_return": 752.0, "train_length": 500.0, "train_episodes": 284.0}
+{"step": 284000, "dataset_size": 142000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 284.0}
+{"step": 284000, "dataset_size": 142000.0, "train_return": 744.0, "train_length": 500.0, "train_episodes": 284.0}
+{"step": 285000, "eval_return": 772.0585571289063, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 285000, "source_eval_return": 768.52880859375, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 20.3931827545166}
+{"step": 285000}
+{"step": 285000, "eval_return": 760.9, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 285000, "model_loss": 1.59304678440094, "model_grad_norm": 6.955660820007324, "image_loss": 0.3905960023403168, "reward_loss": 0.06546026468276978, "cont_loss": 3.933542727652117e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 1.8949836492538452, "rep_loss": 1.8949836492538452, "kl": 1.5167288780212402, "prior_ent": 41.74429702758789, "post_ent": 40.20783233642578, "normed_target_mean": 0.6888324618339539, "normed_target_std": 0.3448038101196289, "normed_target_min": -0.23762939870357513, "normed_target_max": 1.0071728229522705, "EMA_005": 462.4552917480469, "EMA_095": 667.8944702148438, "value_mean": 603.8526000976562, "value_std": 70.74193572998047, "value_min": 409.9679870605469, "value_max": 672.4312744140625, "target_mean": 603.96728515625, "target_std": 70.83799743652344, "target_min": 413.6177978515625, "target_max": 669.3674926757812, "imag_reward_mean": 1.032389521598816, "imag_reward_std": 0.9698103666305542, "imag_reward_min": -1.1582374526142303e-07, "imag_reward_max": 2.00115966796875, "imag_action_mean": -0.026833124458789825, "imag_action_std": 0.7619702816009521, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": 0.01019939873367548, "actor_loss": -0.0005540139973163605, "actor_grad_norm": 0.105433389544487, "value_loss": 1.072725534439087, "value_grad_norm": 0.1408820003271103, "update_count": 70099.0, "fps": 6.888510827785247}
+{"step": 288000, "dataset_size": 144000.0, "train_return": 741.0, "train_length": 500.0, "train_episodes": 288.0}
+{"step": 288000, "dataset_size": 144000.0, "train_return": 747.0, "train_length": 500.0, "train_episodes": 288.0}
+{"step": 288000, "dataset_size": 144000.0, "train_return": 746.0, "train_length": 500.0, "train_episodes": 288.0}
+{"step": 288000, "dataset_size": 144000.0, "train_return": 734.0, "train_length": 500.0, "train_episodes": 288.0}
+{"step": 292000, "dataset_size": 146000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 292.0}
+{"step": 292000, "dataset_size": 146000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 292.0}
+{"step": 292000, "dataset_size": 146000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 292.0}
+{"step": 292000, "dataset_size": 146000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 292.0}
+{"step": 295000, "eval_return": 762.1378112792969, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 295000, "source_eval_return": 760.9835205078125, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 20.942768096923828}
+{"step": 295000}
+{"step": 295000, "eval_return": 761.3, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 295000, "model_loss": 1.5894765853881836, "model_grad_norm": 6.947770118713379, "image_loss": 0.38847172260284424, "reward_loss": 0.06640519201755524, "cont_loss": 4.169623413902146e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 1.8910001516342163, "rep_loss": 1.8910001516342163, "kl": 1.5119820833206177, "prior_ent": 41.66310501098633, "post_ent": 40.13420486450195, "normed_target_mean": 0.6900007128715515, "normed_target_std": 0.3484249711036682, "normed_target_min": -0.2485233098268509, "normed_target_max": 1.0075420141220093, "EMA_005": 467.8482971191406, "EMA_095": 667.9672241210938, "value_mean": 605.859375, "value_std": 69.61619567871094, "value_min": 413.0416259765625, "value_max": 672.3369140625, "target_mean": 605.9249267578125, "target_std": 69.73363494873047, "target_min": 418.077880859375, "target_max": 669.4758911132812, "imag_reward_mean": 1.0490487813949585, "imag_reward_std": 0.9712494015693665, "imag_reward_min": -1.1377334629969482e-07, "imag_reward_max": 2.001112461090088, "imag_action_mean": -0.015633132308721542, "imag_action_std": 0.7545617818832397, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": -0.049558110535144806, "actor_loss": -0.0003063456679228693, "actor_grad_norm": 0.11004449427127838, "value_loss": 1.069637656211853, "value_grad_norm": 0.1358393281698227, "update_count": 72599.0, "fps": 6.77761331304402}
+{"step": 296000, "dataset_size": 148000.0, "train_return": 755.0, "train_length": 500.0, "train_episodes": 296.0}
+{"step": 296000, "dataset_size": 148000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 296.0}
+{"step": 296000, "dataset_size": 148000.0, "train_return": 757.0, "train_length": 500.0, "train_episodes": 296.0}
+{"step": 296000, "dataset_size": 148000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 296.0}
+{"step": 300000, "dataset_size": 150000.0, "train_return": 756.0, "train_length": 500.0, "train_episodes": 300.0}
+{"step": 300000, "dataset_size": 150000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 300.0}
+{"step": 300000, "dataset_size": 150000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 300.0}
+{"step": 300000, "dataset_size": 150000.0, "train_return": 763.0, "train_length": 500.0, "train_episodes": 300.0}
+{"step": 304000, "dataset_size": 152000.0, "train_return": 758.0, "train_length": 500.0, "train_episodes": 304.0}
+{"step": 304000, "dataset_size": 152000.0, "train_return": 759.0, "train_length": 500.0, "train_episodes": 304.0}
+{"step": 304000, "dataset_size": 152000.0, "train_return": 763.0, "train_length": 500.0, "train_episodes": 304.0}
+{"step": 304000, "dataset_size": 152000.0, "train_return": 764.0, "train_length": 500.0, "train_episodes": 304.0}
+{"step": 305000, "eval_return": 781.2430114746094, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 305000, "source_eval_return": 781.376708984375, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 21.587182998657227}
+{"step": 305000}
+{"step": 305000, "eval_return": 765.2, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 305000, "model_loss": 1.577147126197815, "model_grad_norm": 6.8401689529418945, "image_loss": 0.38397544622421265, "reward_loss": 0.06685714423656464, "cont_loss": 3.786419528611917e-12, "kl_free": 1.0, "dyn_scale": 0.5, "rep_scale": 0.09999999999999999, "dyn_loss": 1.8771917819976807, "rep_loss": 1.8771917819976807, "kl": 1.4955902099609375, "prior_ent": 41.471378326416016, "post_ent": 39.9539680480957, "normed_target_mean": 0.6974135041236877, "normed_target_std": 0.3461305797100067, "normed_target_min": -0.23832029104232788, "normed_target_max": 1.0076415538787842, "EMA_005": 464.1590881347656, "EMA_095": 667.0283203125, "value_mean": 605.5715942382812, "value_std": 70.1072769165039, "value_min": 412.7862854003906, "value_max": 671.3217163085938, "target_mean": 605.6400146484375, "target_std": 70.22262573242188, "target_min": 415.7971496582031, "target_max": 668.5778198242188, "imag_reward_mean": 1.0599161386489868, "imag_reward_std": 0.9692037105560303, "imag_reward_min": -1.1506080710432798e-07, "imag_reward_max": 2.0011284351348877, "imag_action_mean": -0.025451265275478363, "imag_action_std": 0.7634910941123962, "imag_action_min": -1.0, "imag_action_max": 1.0, "actor_entropy": 0.007540179416537285, "actor_loss": -0.0003329050086904317, "actor_grad_norm": 0.10337980091571808, "value_loss": 1.0698970556259155, "value_grad_norm": 0.13576605916023254, "update_count": 75099.0, "fps": 6.882551517517803}
+{"step": 308000, "dataset_size": 154000.0, "train_return": 763.0, "train_length": 500.0, "train_episodes": 308.0}
+{"step": 308000, "dataset_size": 154000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 308.0}
+{"step": 308000, "dataset_size": 154000.0, "train_return": 764.0, "train_length": 500.0, "train_episodes": 308.0}
+{"step": 308000, "dataset_size": 154000.0, "train_return": 767.0, "train_length": 500.0, "train_episodes": 308.0}
+{"step": 312000, "dataset_size": 156000.0, "train_return": 760.0, "train_length": 500.0, "train_episodes": 312.0}
+{"step": 312000, "dataset_size": 156000.0, "train_return": 763.0, "train_length": 500.0, "train_episodes": 312.0}
+{"step": 312000, "dataset_size": 156000.0, "train_return": 751.0, "train_length": 500.0, "train_episodes": 312.0}
+{"step": 312000, "dataset_size": 156000.0, "train_return": 762.0, "train_length": 500.0, "train_episodes": 312.0}
+{"step": 315000, "eval_return": 775.1576110839844, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 315000, "source_eval_return": 778.4869384765625, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 20.912456512451172}
+{"step": 315000, "eval_return": 775.3885925292968, "eval_length": 500.0, "eval_episodes": 10.0}
+{"step": 315000, "source_eval_return": 773.4638671875, "source_eval_length": 500.0, "source_eval_episodes": 1.0, "source_eval_model_loss": 20.6617374420166}
